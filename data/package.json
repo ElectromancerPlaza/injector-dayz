@@ -1,0 +1,17 @@
+{
+  "build": "qwap-29437a",
+  "stack": [
+    "go",
+    "ruby",
+    "rust",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 148,
+  "rev": "buus-f63a"
+}
+# 3byvh4
