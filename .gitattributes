@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+# 33gx-4d64
+# j9mksn
